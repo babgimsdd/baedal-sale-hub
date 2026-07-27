@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+# Googlebot & Google Discover Optimization
+User-agent: Googlebot
+Allow: /
+Max-Image-Preview: large
+
+# Naver Yeti Crawler Optimization
+User-agent: Yeti
+Allow: /
+
+Sitemap: https://delivery-deal.kr/sitemap.xml

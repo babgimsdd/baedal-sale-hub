@@ -1,0 +1,6 @@
+{
+  "name": "대한민국 배달 할인 허브",
+  "description": "대한민국의 주요 배달 서비스 할인, 쿠폰, 무료배달, 카드 혜택 정보를 한곳에서 모아보는 통합 플랫폼",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

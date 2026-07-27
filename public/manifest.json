@@ -1,0 +1,56 @@
+{
+  "id": "https://delivery-deal.kr/",
+  "name": "대한민국 배달 할인 허브",
+  "short_name": "배달할인허브",
+  "description": "배달의민족, 요기요, 쿠팡이츠, 땡겨요, 자사앱 실시간 무료배달 및 브랜드 할인 쿠폰 통합 모음",
+  "lang": "ko-KR",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#e11d48",
+  "categories": ["shopping", "food", "lifestyle"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=192&auto=format&fit=crop&q=80",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=512&auto=format&fit=crop&q=80",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "실시간 할인 모음",
+      "short_name": "할인모음",
+      "description": "배달 앱 실시간 전체 할인 모음 확인",
+      "url": "/#discounts",
+      "icons": [
+        {
+          "src": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=192&auto=format&fit=crop&q=80",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "타임세일 알림",
+      "short_name": "알림설정",
+      "description": "배달 쿠폰 오픈 타임세일 알림 받기",
+      "url": "/#alerts",
+      "icons": [
+        {
+          "src": "https://images.unsplash.com/photo-1526367790999-0150786686a2?w=192&auto=format&fit=crop&q=80",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

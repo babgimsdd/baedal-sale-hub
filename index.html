@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+    
+    <!-- Title & Basic Meta Tags -->
+    <title>대한민국 배달 할인 허브 | 실시간 무료배달·할인쿠폰 총정리</title>
+    <meta name="description" content="배달의민족, 요기요, 쿠팡이츠, 땡겨요, 자사앱 실시간 무료배달, 카드사 혜택 및 동네 할인 소식을 한눈에 확인하세요." />
+    <meta name="keywords" content="배달할인, 무료배달, 배달의민족 쿠폰, 요기요 할인, 쿠팡이츠 할인, 땡겨요 상품권, 치킨 할인, 피자 할인, 배달앱 쿠폰" />
+    <meta name="author" content="대한민국 배달 할인 허브" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://delivery-deal.kr/" />
+
+    <!-- OpenGraph Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="대한민국 배달 할인 허브" />
+    <meta property="og:title" content="대한민국 배달 할인 허브 | 실시간 무료배달·할인쿠폰 총정리" />
+    <meta property="og:description" content="배달의민족, 요기요, 쿠팡이츠, 땡겨요, 자사앱 실시간 무료배달, 카드사 혜택 및 동네 할인 소식을 한눈에 확인하세요." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1526367790999-0150786686a2?auto=format&fit=crop&q=80&w=1200" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="대한민국 배달 할인 허브 대표 이미지" />
+    <meta property="og:url" content="https://delivery-deal.kr/" />
+    <meta property="og:locale" content="ko_KR" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="대한민국 배달 할인 허브 | 실시간 무료배달·할인쿠폰 총정리" />
+    <meta name="twitter:description" content="배달의민족, 요기요, 쿠팡이츠, 땡겨요, 자사앱 실시간 무료배달, 카드사 혜택 및 동네 할인 소식을 한눈에 확인하세요." />
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1526367790999-0150786686a2?auto=format&fit=crop&q=80&w=1200" />
+    <meta name="twitter:site" content="@delivery_deal_kr" />
+
+    <!-- PWA & Mobile Icons -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#e11d48" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="배달할인허브" />
+    <link rel="apple-touch-icon" href="https://images.unsplash.com/photo-1526367790999-0150786686a2?w=192&auto=format&fit=crop&q=80" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').then((reg) => {
+            console.log('SW Registered:', reg.scope);
+          }).catch((err) => {
+            console.log('SW Reg failed:', err);
+          });
+        });
+      }
+    </script>
+  </body>
+</html>
